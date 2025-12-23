@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+[remote "origin"]
+	url = 10.56.155.17:/data/repositories/9/nw/95/09/b4/610342079/670611286.git
+	fetch = +refs/*:refs/*
+	mirror = true
